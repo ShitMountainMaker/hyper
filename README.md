@@ -165,38 +165,3 @@ Output directory:
 
 1. TIGER [1]
 
-## 📚 Citation
-
-If you use GRID in your research, please cite:
-
-```bibtex
-@inproceedings{grid,
-  title     = {Generative Recommendation with Semantic IDs: A Practitioner's Handbook},
-  author    = {Ju, Clark Mingxuan and Collins, Liam and Neves, Leonardo and Kumar, Bhuvesh and Wang, Louis Yufeng and Zhao, Tong and Shah, Neil},
-  booktitle = {Proceedings of the 34th ACM International Conference on Information and Knowledge Management (CIKM)},
-  year      = {2025}
-}
-```
-
-## 🤝 Acknowledgments
-
-- Built with [PyTorch](https://pytorch.org/) and [PyTorch Lightning](https://lightning.ai/)
-- Configuration management by [Hydra](https://hydra.cc/)
-- Inspired by recent advances in generative AI and recommendation systems
-- Part of this repo is built on top of https://github.com/ashleve/lightning-hydra-template
-
-## 📞 Contact
-
-For questions and support:
-- Create an issue on GitHub
-- Contact the development team: Clark Mingxuan Ju (mju@snap.com), Liam Collins (lcollins2@snap.com), Bhuvesh Kumar (bhuvesh@snap.com) and Leonardo Neves (lneves@snap.com).
-
-## Bibliography 
-
-[1] Rajput, Shashank, et al. "Recommender systems with generative retrieval." Advances in Neural Information Processing Systems 36 (2023): 10299-10315.
-
-[2] Deng, Jiaxin, et al. "Onerec: Unifying retrieve and rank with generative recommender and iterative preference alignment." arXiv preprint arXiv:2502.18965 (2025).
-
-[3] Lee, Doyup, et al. "Autoregressive image generation using residual quantization." Proceedings of the IEEE/CVF conference on computer vision and pattern recognition. 2022.
-
-[4] Geng, Shijie, et al. "Recommendation as language processing (rlp): A unified pretrain, personalized prompt & predict paradigm (p5)." Proceedings of the 16th ACM conference on recommender systems. 2022.

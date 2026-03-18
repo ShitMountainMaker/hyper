@@ -70,7 +70,7 @@ class EuclideanPrefixLoss(nn.Module):
 
 
 class HyperbolicPrefixContrastiveLoss(nn.Module):
-    """A minimal hyperbolic prefix-aware regularizer with a small projector."""
+    """Hyperbolic prefix-aware regularizer."""
 
     def __init__(
         self,
@@ -111,7 +111,5 @@ class HyperbolicPrefixContrastiveLoss(nn.Module):
         pair_mask = upper_triangle_pair_mask(batch_size, device=embeddings.device)
 
         positive_loss = positive_weights * pairwise_dist.pow(2)
-        negative_loss = negative_weights * F.relu(
-            self.negative_margin - pairwise_dist
-        ).pow(2)
+        negative_loss = negative_weights * F.relu(self.negative_margin - pairwise_dist).pow(2)
         return (positive_loss[pair_mask] + negative_loss[pair_mask]).mean()
